@@ -1,2 +1,13 @@
 # Auto detect text files and perform LF normalization
 * text=auto
+# Binary files - prevent line ending conversion
+*.pdf binary
+*.pbix binary
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.xlsx binary
+*.docx binary
+*.sqlite binary
+*.db binary
+*.zip binary
